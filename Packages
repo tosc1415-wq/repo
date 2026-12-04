@@ -1,0 +1,18 @@
+Package: com.ivintagelover.solidglass
+Version: 2.1
+Architecture: iphoneos-arm
+Depends: firmware (>=1.0)
+Filename: ./icon-26.rootfull.deb
+Size: 12533116
+MD5sum: 5a866b94d1189b66016ec362a63693e3
+SHA1: 4552f7af322f57dd2b041d2d097bc0a2be8f9863
+SHA256: 86720bd9ff4c6c513cc8360101c2c7ab318015c256428d5b9474b75927404f0d
+Section: Themes
+Description: iOS 26 icons for older devices.
+Depiction: https://github.io/depiction/web/com.ivintagelover.solidglass.html
+Icon: https://github.io/assets/com.ivintagelover.solidglass/icon.png
+Moderndepiction: https://github.io/depiction/native/com.ivintagelover.solidglass.json
+Name: Solid Glass 2
+Sileodepiction: https://github.io/depiction/native/com.ivintagelover.solidglass.json
+Tags: compatible_min::ios1.0, compatible_max::ios17.5
+
